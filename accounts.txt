@@ -1,2 +1,1 @@
-telll Bank accounts module
-subbu:
+Bank accounts module
